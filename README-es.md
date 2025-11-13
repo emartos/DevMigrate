@@ -1,15 +1,36 @@
-# Migración completa de entorno Ubuntu (LAMP + Desarrollo)
+# DevMigrate
 
-Este repositorio contiene los scripts necesarios para **exportar** y **restaurar**
-un entorno completo de trabajo basado en Ubuntu 22.04, incluyendo:
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Shell](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnu-bash&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/ubuntu-22.04-E95420?logo=ubuntu&logoColor=white)
+![Made with Love](https://img.shields.io/badge/made%20with-love-ff69b4)
 
-- LAMP (Apache, PHP, MySQL/MariaDB)  
-- Python, Node.js, Docker  
-- Aplicaciones de escritorio: Chrome, KeePassXC, CrashPlan PRO, PHPStorm, Slack (snap), Warp, DBeaver, Postman, Thunderbird  
-- Configuración de usuario: dotfiles, claves SSH, crontab, configuraciones de aplicaciones  
+```
+ _____            __  ___       _       
+|  __ \          / _|/ _ \     | |      
+| |  | | _____  | |_| | | | ___| |_ ___ 
+| |  | |/ _ \ \ / / | | | |/ _ \ __/ _ \
+| |__| |  __/\ V /| | |_| |  __/ ||  __/
+|_____/ \___| \_/ |_|\___/ \___|\__\___|
 
-El objetivo es que migrar a un nuevo equipo deje de ser un proceso de 2 días y
-pase a ser algo **totalmente scriptado y automatizado**.
+             DevMigrate
+```
+
+**DevMigrate** es una herramienta para exportar y restaurar un entorno de desarrollo completo en Ubuntu 22.04.  
+Incluye copia de LAMP, Docker, lenguajes, aplicaciones de escritorio, dotfiles, SSH, crontabs y configuraciones de usuario.
+
+Su objetivo es que montar un nuevo equipo sea **rápido**, **reproducible** y **sin estrés**.
+
+## ✨ Características
+
+- Backup completo del entorno de desarrollo Ubuntu
+- Exportación de configuraciones de sistema
+- Aplicaciones de escritorio (Chrome, KeePassXC, Slack, Warp, Postman, etc.)
+- Dotfiles, SSH y crontabs
+- Modo *dry-run* y verificación automática de espacio
+- Scripts separados para exportación y restauración
+- Makefile para automatizar todo el proceso
 
 ---
 

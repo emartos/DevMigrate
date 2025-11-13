@@ -1,15 +1,36 @@
-# Ubuntu Workstation Migration (LAMP + Development)
+# DevMigrate
 
-This repository contains scripts to **export** and **restore** a full Ubuntu 22.04
-developer workstation, including:
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Shell](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnu-bash&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/ubuntu-22.04-E95420?logo=ubuntu&logoColor=white)
+![Made with Love](https://img.shields.io/badge/made%20with-love-ff69b4)
 
-- LAMP (Apache, PHP, MySQL/MariaDB)  
-- Python, Node.js, Docker  
-- Desktop apps: Chrome, KeePassXC, CrashPlan PRO, PHPStorm, Slack (snap), Warp, DBeaver, Postman, Thunderbird  
-- User config: dotfiles, SSH keys, crontab, app settings  
+```
+ _____            __  ___       _       
+|  __ \          / _|/ _ \     | |      
+| |  | | _____  | |_| | | | ___| |_ ___ 
+| |  | |/ _ \ \ / / | | | |/ _ \ __/ _ \
+| |__| |  __/\ V /| | |_| |  __/ ||  __/
+|_____/ \___| \_/ |_|\___/ \___|\__\___|
 
-It is designed so that moving to a new machine is **mostly scripted** instead of
-a manual 2‑day marathon.
+             DevMigrate
+```
+
+**DevMigrate** is a toolkit for exporting and restoring a full Ubuntu 22.04 development environment.  
+It includes LAMP, Docker, programming languages, desktop apps, dotfiles, SSH, crontabs, and user settings.
+
+Its purpose is to make setting up a new machine **fast**, **reproducible**, and **stress‑free**.
+
+## ✨ Features
+
+- Full Ubuntu development environment backup
+- System configuration export
+- Desktop applications (Chrome, KeePassXC, Slack, Warp, Postman, etc.)
+- Dotfiles, SSH keys, crontabs
+- *Dry‑run* mode and automatic space checking
+- Separate scripts for export and restore
+- Makefile automation
 
 ---
 
