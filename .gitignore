@@ -1,0 +1,7 @@
+*.tar.gz
+environment_backup_*
+__pycache__/
+.DS_Store
+backup/
+tmp/
+
